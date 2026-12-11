@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "Adaptive Personal Operating System for daily planning, task management, dynamic timetables, focus sessions, habits, study tracking, and personal analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
